@@ -139,6 +139,7 @@ h3 { font-size: 14px; font-weight: 600; letter-spacing: 2px; text-transform: upp
   display: flex; align-items: center; justify-content: center;
 }
 .cell:hover { background: var(--surface2); }
+.cell:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .cell.ship { background: var(--ship); }
 .cell.ship-preview { background: rgba(0,212,255,0.25); }
 .cell.ship-invalid { background: rgba(255,68,68,0.25); }
