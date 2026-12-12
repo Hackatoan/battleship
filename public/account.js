@@ -73,8 +73,9 @@
             if (!ready) { el.innerHTML = ''; return; }
             if (currentUser) {
                 el.innerHTML =
-                    '<span>👤 ' + (currentUser.displayName || currentUser.email) + '</span>' +
+                    '<span>👤 <span id="hk-name"></span></span>' +
                     ' <button type="button" class="btn btn-ghost" id="hk-signout">Sign out</button>';
+                document.getElementById('hk-name').textContent = (currentUser.displayName || currentUser.email);
                 el.querySelector('#hk-signout').onclick = () => signOutUser();
             } else {
                 el.innerHTML = '<button type="button" class="btn btn-ghost" id="hk-signin">Sign in to link stats</button>';
